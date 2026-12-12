@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071321">
+<meta name="description" content="JReed Tech Group is a technology company building practical digital products and solutions for real-world business challenges.">
+<title>JReed Tech Group | Technology with Purpose</title>
+<style>
+:root{--bg:#071321;--panel:#0d2032;--text:#f4f8fc;--muted:#a8b8c9;--green:#8df0c1;--blue:#6acbff;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 10%,#123b4a88,transparent 35%),radial-gradient(ellipse at 0 65%,#18345a66,transparent 35%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.04em;font-size:14px}.logo{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#071321;font-size:20px;font-weight:950;background:linear-gradient(135deg,var(--green),var(--blue));box-shadow:0 8px 30px #6acbff30}.brand small{display:block;color:#91a5b9;font-size:9px;letter-spacing:.2em;font-weight:600}
+nav{display:flex;gap:27px;align-items:center;font-size:13px;color:#c5d1dd}nav a:hover{color:var(--green)}.navbtn{border:1px solid #8df0c166;border-radius:30px;padding:9px 15px;color:var(--green)}
+.hero{padding:92px 0 78px;display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+.pill{display:inline-flex;gap:9px;align-items:center;border:1px solid #8df0c144;border-radius:30px;padding:7px 12px;background:#8df0c10d;color:var(--green);font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.pulse{height:7px;width:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+h1{font-size:clamp(45px,6vw,76px);line-height:1.02;letter-spacing:-.065em;margin:24px 0 22px}h1 em{font-style:normal;background:linear-gradient(90deg,var(--green),var(--blue));color:transparent;background-clip:text}
+.lead{max-width:590px;color:#b6c5d4;font-size:17px;margin:0 0 29px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{border:0;border-radius:30px;padding:13px 20px;font-size:13px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--green);color:#071321}.outline{border:1px solid var(--line);background:#ffffff08;color:#e4edf5}.smallnote{color:#7f94aa;font-size:11px;margin-top:16px}
+.art{height:400px;display:grid;place-items:center;position:relative}.orbit{width:min(370px,90%);aspect-ratio:1;border:1px solid #8df0c13d;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#6acbff12,transparent 65%)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #6acbff2b;border-radius:50%;inset:35px}.orbit:after{inset:76px;border-color:#8df0c13b}.hub{height:138px;width:138px;border-radius:30px;display:grid;place-items:center;background:linear-gradient(145deg,#16384a,#0b1c2c);border:1px solid #8df0c177;box-shadow:0 0 65px #6acbff20;z-index:1}.hub strong{font-size:38px;letter-spacing:-.08em;background:linear-gradient(130deg,var(--green),var(--blue));color:transparent;background-clip:text}.float{position:absolute;z-index:2;padding:12px 15px;border:1px solid var(--line);border-radius:13px;background:#0b1b2deF;box-shadow:0 15px 40px #0004;color:#9fb2c5;font-size:11px}.float b{display:block;color:#f1f6fa;font-size:12px}.one{top:38px;right:0}.two{bottom:48px;left:0}.three{bottom:5px;right:12px}
+section{padding:68px 0;border-top:1px solid var(--line)}.eyebrow{font-size:10px;color:var(--green);font-weight:850;letter-spacing:.18em;text-transform:uppercase}.heading{font-size:clamp(30px,4vw,43px);line-height:1.12;letter-spacing:-.05em;margin:11px 0}.sub{color:var(--muted);max-width:650px;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}.card{padding:23px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#10273b,#0b1a2a);min-height:180px}.ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#8df0c114;border:1px solid #8df0c133;color:var(--green);font-size:19px;margin-bottom:18px}.card h3{font-size:16px;margin:0 0 7px}.card p{font-size:13px;color:var(--muted);margin:0}
+.product{margin-top:30px;padding:30px;border-radius:20px;border:1px solid #8df0c144;background:linear-gradient(120deg,#123343,#0d2032 70%);display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.tag{color:var(--green);font-size:10px;font-weight:800;letter-spacing:.15em}.product h3{font-size:28px;letter-spacing:-.04em;margin:7px 0}.product p{color:#b5c5d4;max-width:700px;margin:0;font-size:14px}.productmark{width:82px;height:82px;border-radius:23px;display:grid;place-items:center;border:1px solid #8df0c155;background:#8df0c10d;color:var(--green);font-size:34px;font-weight:900}
+.signup{display:grid;grid-template-columns:1fr .9fr;gap:38px;align-items:center;padding:clamp(25px,5vw,48px);border:1px solid #8df0c144;border-radius:24px;background:linear-gradient(120deg,#153a45,#0d2032 75%)}.signup h2{font-size:clamp(30px,4vw,43px);line-height:1.08;letter-spacing:-.05em;margin:12px 0}.signup p{color:#b4c4d3;margin:0;max-width:440px}.form{display:grid;gap:11px}.field{width:100%;padding:13px 14px;border:1px solid #ffffff24;border-radius:11px;background:#061321aa;color:#fff;font:inherit;font-size:13px;outline:none}.field:focus{border-color:var(--green)}.field::placeholder{color:#8295a9}select.field{color:#b9c8d7}select option{background:#0d2032}.form .btn{width:100%;margin-top:3px}.fine{font-size:10px;color:#8da1b5}.msg{display:none;color:var(--green);font-size:12px}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:27px 0 35px;color:#8295a9;font-size:11px}.footbrand{color:#e4edf5;font-weight:800}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding:65px 0 45px;gap:0}.art{height:330px}.cards{grid-template-columns:1fr}.signup{grid-template-columns:1fr;gap:25px}nav{gap:13px}nav a:not(.navbtn){display:none}}
+@media(max-width:430px){.wrap{width:calc(100% - 30px)}header{height:70px}.brand{font-size:11px}.logo{width:36px;height:36px}.navbtn{font-size:10px;padding:8px 10px}.hero{padding-top:52px}h1{font-size:46px}.art{height:290px}.orbit{width:265px}.hub{width:105px;height:105px}.float{padding:9px 11px;font-size:9px}.float b{font-size:10px}.one{top:12px}.two{bottom:35px}.three{bottom:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="#"><span class="logo">J</span><span>JREED TECH GROUP<small>TECHNOLOGY WITH PURPOSE</small></span></a>
+<nav><a href="#about">About</a><a href="#products">Our work</a><a class="navbtn" href="#early-access">Get early access ↗</a></nav>
+</header>
+<main>
+<div class="hero">
+<div>
+<div class="pill"><span class="pulse"></span> Independent technology company</div>
+<h1>Technology with purpose. <em>Built to solve real problems.</em></h1>
+<p class="lead">JReed Tech Group develops practical technology products and solutions that help people and businesses work smarter, make informed decisions and improve how they operate. We build with real-world needs in mind—not technology for its own sake.</p>
+<div class="actions"><a class="btn primary" href="#products">Explore our work&nbsp; →</a><a class="btn outline" href="#about">About JReed</a></div>
+<div class="smallnote">Our products and solutions are being developed and introduced in stages.</div>
+</div>
+<div class="art"><div class="orbit"><div class="hub"><strong>JR</strong></div><div class="float one"><b>Practical technology</b>Designed for real needs</div><div class="float two"><b>Useful intelligence</b>Make informed decisions</div><div class="float three"><b>Better operations</b>Build with purpose</div></div></div>
+</div>
+<section id="about">
+<div class="eyebrow">The company</div><h2 class="heading">A technology company. Not just one product.</h2><p class="sub">JReed Tech Group is the company behind a growing portfolio of technology initiatives. We identify practical problems, develop digital products and build solutions that can create lasting value for businesses and the people they serve. HustleGuard is one of our products—not the definition of JReed.</p>
+<div class="cards">
+<article class="card"><div class="ico">◎</div><h3>Identify real problems</h3><p>We start with the challenges people and businesses actually face, then shape technology around those needs.</p></article>
+<article class="card"><div class="ico">⌁</div><h3>Build useful solutions</h3><p>We develop digital products and systems that make information more useful and everyday work more effective.</p></article>
+<article class="card"><div class="ico">↗</div><h3>Create lasting value</h3><p>We aim to help businesses improve how they operate, make decisions and pursue sustainable growth.</p></article>
+</div>
+</section>
+<section id="products">
+<div class="eyebrow">Products & initiatives</div><h2 class="heading">Technology built around practical needs.</h2><p class="sub">Our work is developed through focused products and initiatives. Each has its own purpose and audience, while sharing the JReed commitment to useful, human-centred technology.</p>
+<div class="product"><div><div class="tag">FLAGSHIP PRODUCT · IN DEVELOPMENT</div><h3>HustleGuard</h3><p>HustleGuard is a business intelligence and management platform for physical businesses. It is being developed to help owners understand how their businesses are performing, identify issues and opportunities, and work towards reliable remote monitoring and accountable day-to-day operations. Its long-term direction is to help owners start, stabilize and monitor businesses—even when they cannot be physically present.</p></div><div class="productmark">H</div></div>
+<div class="cards">
+<article class="card"><div class="ico">▦</div><h3>Understand</h3><p>Bring important business information together, including stock, sales and performance.</p></article>
+<article class="card"><div class="ico">✳</div><h3>See what needs attention</h3><p>Work towards useful insights that identify trends, risks and opportunities.</p></article>
+<article class="card"><div class="ico">⌂</div><h3>Stay connected</h3><p>Build towards better visibility and more accountable business operations from wherever you are.</p></article>
+</div>
+</section>
+<section id="early-access">
+<div class="signup"><div><div class="eyebrow">Connect with JReed</div><h2>Follow what we are building.</h2><p>Register your interest to receive updates about JReed Tech Group, our products, announcements and opportunities to get involved.</p></div>
+<form class="form" id="signupForm">
+<input class="field" name="name" placeholder="Your full name" autocomplete="name" required>
+<input class="field" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+<input class="field" name="phone" placeholder="Phone number (optional)" autocomplete="tel">
+<select class="field" name="interest" required><option value="" disabled selected>I'm interested as a…</option><option>Business owner</option><option>Business manager</option><option>Potential partner</option><option>Investor</option><option>Other</option></select>
+<button class="btn primary" type="submit">Keep me updated&nbsp; →</button>
+<div class="fine">By registering, you agree that JReed Tech Group may contact you about relevant company and product updates.</div>
+<div class="msg" id="formMessage" role="status"></div>
+</form></div>
+</section>
+</main>
+<footer><div><span class="footbrand">JReed Tech Group</span> · Technology with purpose</div><div>© <span id="year"></span> JReed Tech Group. All rights reserved.</div></footer>
+</div>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('signupForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const data=new FormData(this);
+ const record={name:data.get('name'),email:data.get('email'),phone:data.get('phone'),interest:data.get('interest')};
+ const msg=document.getElementById('formMessage');
+ msg.textContent='Thank you, '+record.name+'. This form is a preview and is not yet connected to a signup service.';
+ msg.style.display='block';
+});
+</script>
+</body>
+</html>
